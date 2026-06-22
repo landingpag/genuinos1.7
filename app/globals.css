@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f3f1;
+  color: #171717;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #c8a45d;
+  outline-offset: 2px;
+}
+
+.premium-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #c8a45d #242424;
+}
+
+.premium-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.premium-scroll::-webkit-scrollbar-thumb {
+  background: #c8a45d;
+  border-radius: 99px;
+}
+
+.premium-scroll::-webkit-scrollbar-track {
+  background: #242424;
+}
